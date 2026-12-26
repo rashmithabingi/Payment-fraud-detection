@@ -4,7 +4,7 @@
 
 ## Data
 - 1,296,675 simulated transactions, 7,506 frauds (0.58%)
-- Source: - Source: https://www.kaggle.com/datasets/kartik2112/fraud-detection
+- Source: https://www.kaggle.com/datasets/kartik2112/fraud-detection
 
 ## Tools
 PostgreSQL (SQL), Python, XGBoost, Excel, Power BI.
